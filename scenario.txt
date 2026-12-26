@@ -1,0 +1,14 @@
+all 8 weeks (everyone pays Rs 25)
+            orders      cm  net_per_store_night
+city                                          
+Bengaluru    42.4  2624.0                324.0
+Gurugram     21.4  1306.7               -993.3
+Hyderabad    21.6  1365.7               -934.3
+Mumbai       36.5  2259.5                -40.5
+last 4 weeks (everyone pays Rs 25)
+            orders      cm  net_per_store_night
+city                                          
+Bengaluru    42.6  2579.4                279.4
+Gurugram     21.4  1314.6               -985.4
+Hyderabad    21.8  1397.2               -902.8
+Mumbai       37.1  2365.8                 65.8
