@@ -6,7 +6,7 @@ Put the dataset CSV/JSON files in `data/`, then:
     streamlit run app.py
 
 - SQL: `sql/` | Report: `out/report.pdf` | CFO memo: `out/cfo_memo.pdf` | AI note: `AI_JUDGMENT.md`
-- Live dashboard: (add link)
+- Live dashboard: - Live dashboard: https://zippto-night-owl-pfekvlxpwnsezrkxpqs5qc.streamlit.app/
 
 ## Ask the data
 Set `ANTHROPIC_API_KEY` in Streamlit secrets. Never commit the key.
