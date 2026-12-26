@@ -1,0 +1,6 @@
+pandas
+plotly
+streamlit
+pyarrow
+duckdb
+anthropic
