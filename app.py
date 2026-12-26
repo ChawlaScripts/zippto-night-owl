@@ -2,10 +2,12 @@ import pandas as pd, plotly.express as px, streamlit as st
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
 @st.cache_data
 def load():
-    o=pd.read_parquet('out/orders_clean.parquet')
-    o['week']=o.ts.dt.to_period('W').dt.start_time.dt.date
-    o['margin']=o.net_rev-o.rider-o.packaging-o.store_alloc
-    o['on_time']=(o.delivered_minutes<=o.promised_minutes)*100
+        import glob
+    files = glob.glob('**/*orders_clean*', recursive=True)
+    if not files:
+        st.error(f"Data file not found. App can see: {glob.glob('**/*', recursive=True)}")
+        st.stop()
+    o = pd.read_parquet(files[0])
     return o
 o=load(); st.title("Zippto: is night delivery worth it?")
 f=o
